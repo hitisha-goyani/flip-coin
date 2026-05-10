@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flip Coin Tool</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Flip Coin Tool</h1>
+
+    <!-- Theme Buttons -->
+    <div class="theme-switcher">
+      <button data-theme="gold">Gold</button>
+      <button data-theme="blue">Blue</button>
+      <button data-theme="purple">Purple</button>
+      <button data-theme="green">Green</button>
+    </div>
+
+    <!-- Coin -->
+    <div class="coin-container">
+      <div class="coin" id="coin">
+
+        <div class="side front">
+          Heads
+        </div>
+
+        <div class="side back">
+          Tails
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Result -->
+    <h2 id="result">Click Flip Coin</h2>
+
+    <!-- Button -->
+    <button class="flip-btn" id="flipBtn">
+      Flip Coin
+    </button>
+
+    <div class="burst-container" id="burstContainer"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
